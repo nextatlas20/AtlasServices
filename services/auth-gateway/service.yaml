@@ -1,0 +1,4 @@
+name: auth-gateway
+version: "2.7.1"
+tier: core
+owner: marcus.l

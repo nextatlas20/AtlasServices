@@ -1,0 +1,4 @@
+name: ledger-exporter
+version: "1.6.0"
+tier: core
+owner: ines.c

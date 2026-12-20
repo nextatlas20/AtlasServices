@@ -1,0 +1,4 @@
+name: metrics-relay
+version: "0.8.2"
+tier: internal
+owner: ben.t

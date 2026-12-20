@@ -1,0 +1,4 @@
+name: search-indexer
+version: "0.9.3"
+tier: edge
+owner: lena.m
