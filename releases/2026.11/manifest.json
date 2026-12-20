@@ -1,0 +1,30 @@
+{
+  "release": "2026.11",
+  "services": [
+    {
+      "name": "audit-trail",
+      "version": "4.0.2",
+      "tier": "core"
+    },
+    {
+      "name": "auth-gateway",
+      "version": "2.7.1",
+      "tier": "core"
+    },
+    {
+      "name": "billing-engine",
+      "version": "3.2.0",
+      "tier": "core"
+    },
+    {
+      "name": "ledger-exporter",
+      "version": "1.6.0",
+      "tier": "core"
+    },
+    {
+      "name": "notification-hub",
+      "version": "1.14.0",
+      "tier": "edge"
+    }
+  ]
+}
